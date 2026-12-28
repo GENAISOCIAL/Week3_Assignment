@@ -1,0 +1,213 @@
+Subject,Relation,Object
+Agriculture - Farmers Welfare Department,OFFERS,Farmers Training
+Farmers Training,BENEFITS,Farmers
+Farmers Training,PROVIDES,Grants
+Farmers Training,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Training of Farmers on Pulses Production Technologies
+Training of Farmers on Pulses Production Technologies,BENEFITS,Farmers
+Training of Farmers on Pulses Production Technologies,PROVIDES,Grants
+Training of Farmers on Pulses Production Technologies,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Farmers Interest Group  (FIG)
+Farmers Interest Group  (FIG),BENEFITS,Farmers
+Farmers Interest Group  (FIG),PROVIDES,Grants
+Farmers Interest Group  (FIG),SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Organizing Block  Demonstration through  Department and also  through TNAU
+Organizing Block  Demonstration through  Department and also  through TNAU,BENEFITS,Farmers
+Organizing Block  Demonstration through  Department and also  through TNAU,PROVIDES,Grants
+Organizing Block  Demonstration through  Department and also  through TNAU,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Farm Production System and micro enterprises - Sponsored By State Govt
+Farm Production System and micro enterprises - Sponsored By State Govt,BENEFITS,Farmers
+Farm Production System and micro enterprises - Sponsored By State Govt,PROVIDES,Subsidy
+Farm Production System and micro enterprises - Sponsored By State Govt,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Livelihood activities for asset less persons - Sponsored By State Govt
+Livelihood activities for asset less persons - Sponsored By State Govt,BENEFITS,Farmers
+Livelihood activities for asset less persons - Sponsored By State Govt,PROVIDES,Subsidy
+Livelihood activities for asset less persons - Sponsored By State Govt,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Micro Nutrient spray
+Micro Nutrient spray,BENEFITS,Farmers
+Micro Nutrient spray,PROVIDES,Subsidy
+Micro Nutrient spray,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Nuclear Poly Hedrosis Virus
+Distribution of Nuclear Poly Hedrosis Virus,BENEFITS,Farmers
+Distribution of Nuclear Poly Hedrosis Virus,PROVIDES,Subsidy
+Distribution of Nuclear Poly Hedrosis Virus,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Organizing Block Demonstration
+Organizing Block Demonstration,BENEFITS,Farmers
+Organizing Block Demonstration,PROVIDES,Subsidy
+Organizing Block Demonstration,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",BENEFITS,Farmers
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",PROVIDES,Subsidy
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Low Tension power tariff subsidy
+Low Tension power tariff subsidy,BENEFITS,Manufacturers
+Low Tension power tariff subsidy,PROVIDES,Subsidy
+Low Tension power tariff subsidy,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Pipes carrying water from source to field - Pulses ISPOM
+Pipes carrying water from source to field - Pulses ISPOM,BENEFITS,Farmers
+Pipes carrying water from source to field - Pulses ISPOM,PROVIDES,Subsidy
+Pipes carrying water from source to field - Pulses ISPOM,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Rhizobium Packets - Oilseeds
+Distribution of Rhizobium Packets - Oilseeds,BENEFITS,Farmers
+Distribution of Rhizobium Packets - Oilseeds,PROVIDES,Subsidy
+Distribution of Rhizobium Packets - Oilseeds,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Production of Foundation Seeds
+Production of Foundation Seeds,BENEFITS,Farmers
+Production of Foundation Seeds,PROVIDES,Subsidy
+Production of Foundation Seeds,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Integrated Pest  Management Demonstration  cum Training
+Integrated Pest  Management Demonstration  cum Training,BENEFITS,Farmers
+Integrated Pest  Management Demonstration  cum Training,PROVIDES,Grants
+Integrated Pest  Management Demonstration  cum Training,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Gypsum
+Distribution of Gypsum,BENEFITS,Farmers
+Distribution of Gypsum,PROVIDES,Subsidy
+Distribution of Gypsum,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Special capital subsidy for thrust sector enterprises
+Special capital subsidy for thrust sector enterprises,BENEFITS,Manufacturers
+Special capital subsidy for thrust sector enterprises,PROVIDES,Subsidy
+Special capital subsidy for thrust sector enterprises,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Quality Paddy seed Distribution
+Quality Paddy seed Distribution,BENEFITS,Farmers
+Quality Paddy seed Distribution,PROVIDES,Incentives
+Quality Paddy seed Distribution,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",BENEFITS,Farmers
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES,Incentives
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Production of Certified Seeds
+Production of Certified Seeds,BENEFITS,Farmers
+Production of Certified Seeds,PROVIDES,Subsidy
+Production of Certified Seeds,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Certified  Seeds of maize
+Distribution of Certified  Seeds of maize,BENEFITS,Farmers
+Distribution of Certified  Seeds of maize,PROVIDES,Subsidy
+Distribution of Certified  Seeds of maize,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of manually operated Plant Protection Equipment
+Distribution of manually operated Plant Protection Equipment,BENEFITS,Farmers
+Distribution of manually operated Plant Protection Equipment,PROVIDES,Subsidy
+Distribution of manually operated Plant Protection Equipment,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Soil  Health card
+Distribution of Soil  Health card,BENEFITS,Farmers
+Distribution of Soil  Health card,PROVIDES,Subsidy
+Distribution of Soil  Health card,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Gypsum - Oil Seeds
+Distribution of Gypsum - Oil Seeds,BENEFITS,Farmers
+Distribution of Gypsum - Oil Seeds,PROVIDES,Subsidy
+Distribution of Gypsum - Oil Seeds,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Training to Farmers
+Training to Farmers,BENEFITS,Farmers
+Training to Farmers,PROVIDES,Grants
+Training to Farmers,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Pipes carrying water  from source to field
+Pipes carrying water  from source to field,BENEFITS,Farmers
+Pipes carrying water  from source to field,PROVIDES,Subsidy
+Pipes carrying water  from source to field,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Generator subsidy
+Generator subsidy,BENEFITS,Manufacturers
+Generator subsidy,PROVIDES,Subsidy
+Generator subsidy,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Organizing Block demonstration on Polythene mulch Technology in Groundnut
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,BENEFITS,Farmers
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,PROVIDES,Grants
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Reservation for Micro Enterprises in TANSIDCO Industrial Estates
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,BENEFITS,Manufacturers
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,PROVIDES,Incentives
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",BENEFITS,Manufacturers
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",PROVIDES,Incentives
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Infrastructure subsidy for Privately Developed Industrial Estates.
+Infrastructure subsidy for Privately Developed Industrial Estates.,BENEFITS,Farmers
+Infrastructure subsidy for Privately Developed Industrial Estates.,PROVIDES,Incentives
+Infrastructure subsidy for Privately Developed Industrial Estates.,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Term loan obtained for Technology upgradation / modernisation schemes
+Term loan obtained for Technology upgradation / modernisation schemes,BENEFITS,Manufacturers
+Term loan obtained for Technology upgradation / modernisation schemes,PROVIDES,Incentives
+Term loan obtained for Technology upgradation / modernisation schemes,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),BENEFITS,Manufacturers
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),PROVIDES,Incentives
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,BENEFITS,Manufacturers
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,PROVIDES,Subsidy
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Term loan obtained under Credit Guarantee Fund Trust Scheme
+Term loan obtained under Credit Guarantee Fund Trust Scheme,BENEFITS,Manufacturers
+Term loan obtained under Credit Guarantee Fund Trust Scheme,PROVIDES,Incentives
+Term loan obtained under Credit Guarantee Fund Trust Scheme,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,BENEFITS,Manufacturers
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,PROVIDES,Incentives
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Price Preference for Micro and Small Enterprises in Government purchases
+Price Preference for Micro and Small Enterprises in Government purchases,BENEFITS,Farmers
+Price Preference for Micro and Small Enterprises in Government purchases,PROVIDES,Subsidy
+Price Preference for Micro and Small Enterprises in Government purchases,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Waiver of Earnest Money Deposit for participation in Tenders
+Waiver of Earnest Money Deposit for participation in Tenders,BENEFITS,Farmers
+Waiver of Earnest Money Deposit for participation in Tenders,PROVIDES,Subsidy
+Waiver of Earnest Money Deposit for participation in Tenders,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Subsidy on the cost of Patent Registration in India or abroad
+Subsidy on the cost of Patent Registration in India or abroad,BENEFITS,Manufacturers
+Subsidy on the cost of Patent Registration in India or abroad,PROVIDES,Subsidy
+Subsidy on the cost of Patent Registration in India or abroad,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Reimbursement of hall rent for conducting exhibition by MSME Association
+Reimbursement of hall rent for conducting exhibition by MSME Association,BENEFITS,Manufacturers
+Reimbursement of hall rent for conducting exhibition by MSME Association,PROVIDES,Subsidy
+Reimbursement of hall rent for conducting exhibition by MSME Association,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Subsidy on the cost of Trade Mark Registration in India or abroad
+Subsidy on the cost of Trade Mark Registration in India or abroad,BENEFITS,Manufacturers
+Subsidy on the cost of Trade Mark Registration in India or abroad,PROVIDES,Subsidy
+Subsidy on the cost of Trade Mark Registration in India or abroad,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",BENEFITS,Manufacturers
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",PROVIDES,Subsidy
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Skill Development Training Schemes and Skill Upgradation Training Schemes
+Skill Development Training Schemes and Skill Upgradation Training Schemes,BENEFITS,Manufacturers
+Skill Development Training Schemes and Skill Upgradation Training Schemes,PROVIDES,Incentives
+Skill Development Training Schemes and Skill Upgradation Training Schemes,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Unemployed Youth Employment Generation Programme (UYEGP)
+Unemployed Youth Employment Generation Programme (UYEGP),BENEFITS,Manufacturers
+Unemployed Youth Employment Generation Programme (UYEGP),PROVIDES,Subsidy
+Unemployed Youth Employment Generation Programme (UYEGP),SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Livelihood activities for asset less persons-2012
+Livelihood activities for asset less persons-2012,BENEFITS,Farmers
+Livelihood activities for asset less persons-2012,PROVIDES,Subsidy
+Livelihood activities for asset less persons-2012,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,BENEFITS,Manufacturers
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,PROVIDES,Incentives
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Stamp duty exemption on mortgaged and pledged documents
+Stamp duty exemption on mortgaged and pledged documents,BENEFITS,Manufacturers
+Stamp duty exemption on mortgaged and pledged documents,PROVIDES,Incentives
+Stamp duty exemption on mortgaged and pledged documents,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Production of Foundation and Certified Seeds
+Production of Foundation and Certified Seeds,BENEFITS,Farmers
+Production of Foundation and Certified Seeds,PROVIDES,Subsidy
+Production of Foundation and Certified Seeds,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Minikits  at free of cost
+Distribution of Minikits  at free of cost,BENEFITS,Farmers
+Distribution of Minikits  at free of cost,PROVIDES,Grants
+Distribution of Minikits  at free of cost,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Visit of Contract Farming  farmers to the Research  Stations in Karnataka
+Visit of Contract Farming  farmers to the Research  Stations in Karnataka,BENEFITS,Farmers
+Visit of Contract Farming  farmers to the Research  Stations in Karnataka,PROVIDES,Grants
+Visit of Contract Farming  farmers to the Research  Stations in Karnataka,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Production of Certified  Seeds of Maize
+Production of Certified  Seeds of Maize,BENEFITS,Farmers
+Production of Certified  Seeds of Maize,PROVIDES,Subsidy
+Production of Certified  Seeds of Maize,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Rhizobium
+Distribution of Rhizobium,BENEFITS,Farmers
+Distribution of Rhizobium,PROVIDES,Subsidy
+Distribution of Rhizobium,SPONSORED_BY,State
+Agriculture - Farmers Welfare Department,OFFERS,Distribution of Certified seeds - Oil Seeds
+Distribution of Certified seeds - Oil Seeds,BENEFITS,Farmers
+Distribution of Certified seeds - Oil Seeds,PROVIDES,Subsidy
+Distribution of Certified seeds - Oil Seeds,SPONSORED_BY,State
