@@ -1,0 +1,184 @@
+{
+  "name": "Day 2 - n8n Test Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "CSV Upload",
+        "formDescription": "Upload your CSV file",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Upload CSV",
+              "fieldType": "file"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.8,
+      "position": [
+        0,
+        0
+      ],
+      "id": "759abba5-d44f-4699-a799-6313d7f45953",
+      "name": "On form submission",
+      "webhookId": "7f5195f5-73fa-49a9-a09b-7aa95e2d263f"
+    },
+    {
+      "parameters": {
+        "binaryPropertyName": "Upload_CSV",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "941ef33f-f582-4eff-b787-d955819c16a1",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Clean this student enrollment row and return ONLY a JSON object.\n\nRow data: {{ JSON.stringify($json) }}\n\nRules:\n- Name: Title Case (Manoj K)\n- Email: if invalid set INVALID_EMAIL\n- Phone: if less than 10 digits set MISSING\n- Course: only Python or Machine Learning or Data\nScience\n- Fee_Paid: yes/YES = true, no/NO = false\n- City: Title Case, empty = UNKNOWN\n- Enrolled_Date: convert to YYYY-MM-DD\n\nReturn ONLY raw JSON. No explanation. No markdown.",
+        "hasOutputParser": true,
+        "messages": {
+          "messageValues": []
+        },
+        "batching": {
+          "batchSize": 1,
+          "delayBetweenBatches": 5000
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        448,
+        0
+      ],
+      "id": "ff79666f-2637-4be2-bc4e-96f3793230c3",
+      "name": "Basic LLM Chain"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-20b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        336,
+        208
+      ],
+      "id": "cb38e072-5d93-48a7-b499-dfb68ecd29c3",
+      "name": "Groq Chat Model",
+      "credentials": {
+        "groqApi": {
+          "id": "eu8tVv3yrdJBpcwK",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(item => {\n  const raw = item.json.text;\n  const data = typeof raw === \"string\" ? JSON.parse(raw) : raw;\n\n  let phone = (data[\"Phone 1 - Value\"] || \"\").replace(/\\D/g, \"\");\n  if (phone.length === 12 && phone.startsWith(\"91\")) {\n    phone = phone.slice(2);\n  }\n\n  const labels = (data[\"Labels\"] || \"\")\n    .split(\":::\")\n    .map(label => label.trim())\n    .filter(Boolean);\n\n  return {\n    json: {\n      firstName: (data[\"First Name\"] || \"\").trim(),\n      email: (data[\"Email\"] || \"\").trim().toLowerCase(),\n      phone: phone,\n      notes: (data[\"Notes\"] || \"\").trim(),\n      labels: labels\n    }\n  };\n});"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        800,
+        0
+      ],
+      "id": "accebc8c-1988-4a3f-a5e2-91cdba3bea20",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "position": [
+        1024,
+        0
+      ],
+      "id": "3cdf4514-aa85-4193-b4d1-fef817e317e2",
+      "name": "Convert to File"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Groq Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Convert to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "b6289ee9-6385-498b-b9fd-f0d4da7f0653",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "fc2b169dd16c29701ea16276e79f5c834d2137a16b3afbe692abb4bb19e8c631"
+  },
+  "nodeGroups": [],
+  "id": "X5Kr1BWtKELbWPgS",
+  "tags": []
+}
