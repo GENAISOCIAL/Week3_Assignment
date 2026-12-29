@@ -1,0 +1,258 @@
+{
+  "name": "students_clean",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "c849b4e0-2f23-477b-8bf3-585991f674de",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "operation": "download",
+        "fileId": {
+          "__rl": true,
+          "value": "1pLgyAyEcx8C4Kpx-Y-bz2QkikPU8aeQ5",
+          "mode": "list",
+          "cachedResultName": "student_enrollment_raw_.csv",
+          "cachedResultUrl": "https://drive.google.com/file/d/1pLgyAyEcx8C4Kpx-Y-bz2QkikPU8aeQ5/view?usp=drivesdk"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        224,
+        0
+      ],
+      "id": "0091eba1-be55-40a3-9280-e92eaf5d46d9",
+      "name": "Download file",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "xTHCtBOqB8UI2XS4",
+          "name": "Google Drive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "1be3db40-ac55-4bf1-b8aa-ce4c84c1890a",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "jsCode": "const titleCase = (s) => (s || '').toString().trim().toLowerCase()\n  .replace(/\\s+/g, ' ')\n  .replace(/\\b\\w/g, c => c.toUpperCase());\n\nreturn $input.all()\n  .map(item => {\n    const j = item.json;\n    return { json: {\n      Student_ID: (j.Student_ID || '').toString().trim().toUpperCase(),\n      Name: titleCase(j.Name),\n      Email: (j.Email || '').toString().trim().toLowerCase(),\n      Phone: (j.Phone || '').toString().trim().replace(/\\s+/g, ''),\n      Course: ['ml','ai'].includes((j.Course || '').trim().toLowerCase())\n  ? (j.Course || '').trim().toUpperCase()\n  : titleCase(j.Course),\n      Fee_Paid: (j.Fee_Paid || '').toString().trim().toLowerCase(),\n      City: titleCase(j.City),\n      Enrolled_Date: (j.Enrolled_Date || '').toString().trim(),\n    }};\n  })\n  .filter(item => item.json.Email.includes('@'));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        0
+      ],
+      "id": "6e4ae4a4-6f4f-4e1b-b8dd-6ef74022488f",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "compare": "selectedFields",
+        "fieldsToCompare": "Email, Course",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [
+        896,
+        0
+      ],
+      "id": "9eb5ceb1-7710-4e63-9b24-fb6fa273827d",
+      "name": "Remove Duplicates"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "a1d30f19-6df8-490a-a140-182aed8521cb",
+              "leftValue": "={{ $json.Fee_Paid }}",
+              "rightValue": "yes",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.4,
+      "position": [
+        1120,
+        0
+      ],
+      "id": "bbb40bf1-af6e-4b37-bd2e-a13133bad716",
+      "name": "Filter"
+    },
+    {
+      "parameters": {
+        "options": {
+          "fileName": "students_clean.csv",
+          "headerRow": true
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "position": [
+        640,
+        240
+      ],
+      "id": "b785eb69-6dec-4201-89d7-36828c0cf31d",
+      "name": "Convert to File"
+    },
+    {
+      "parameters": {
+        "name": "students_clean.csv",
+        "driveId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "My Drive"
+        },
+        "folderId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "root",
+          "cachedResultName": "/ (Root folder)"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        1072,
+        240
+      ],
+      "id": "3e604a64-907a-4f31-8c98-988ef0175fb7",
+      "name": "Upload file",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "xTHCtBOqB8UI2XS4",
+          "name": "Google Drive account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Download file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download file": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Remove Duplicates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Remove Duplicates": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter": {
+      "main": [
+        [
+          {
+            "node": "Convert to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to File": {
+      "main": [
+        [
+          {
+            "node": "Upload file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "f0d7bc31-4e06-4c15-8a06-a49835a663a5",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "fc2b169dd16c29701ea16276e79f5c834d2137a16b3afbe692abb4bb19e8c631"
+  },
+  "nodeGroups": [],
+  "id": "3fv8lcoYh3KDE80m",
+  "tags": []
+}
