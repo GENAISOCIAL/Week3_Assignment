@@ -1,0 +1,10 @@
+streamlit
+groq
+faiss-cpu
+rank-bm25
+sentence-transformers
+networkx
+python-dotenv
+requests
+beautifulsoup4
+numpy
